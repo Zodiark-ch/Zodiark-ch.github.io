@@ -28,7 +28,7 @@ featured: false
 
 hugoblox:
   ids:
-    doi: 
+    # doi:
 
 
 

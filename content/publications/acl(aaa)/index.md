@@ -38,7 +38,7 @@ featured: false
 # Standard identifiers for auto-linking
 hugoblox:
   ids:
-    doi: 
+    # doi:
 
 # Custom links
 links:

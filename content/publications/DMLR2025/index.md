@@ -29,7 +29,7 @@ featured: true
 
 hugoblox:
   ids:
-    doi: 
+    # doi:
 
 links:
   - type: pdf
